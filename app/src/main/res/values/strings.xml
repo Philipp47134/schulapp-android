@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_tagesplan_beschreibung">Dein Tagesplan, frei skalierbar</string>
+    <string name="widget_stundenplan_beschreibung">Dein Stundenplan Mo–Fr, frei skalierbar</string>
+</resources>
